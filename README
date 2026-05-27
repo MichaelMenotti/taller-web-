@@ -9,3 +9,7 @@
 3. Entrar a:
 
     http://localhost/
+
+4. Para ver la base de datos en la terminal es:
+
+    docker compose exec db psql -U postgres -d desarrolloweb -c "SELECT * FROM ganadores;"
