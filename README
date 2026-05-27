@@ -1,0 +1,11 @@
+1. Ejecutar este codigo en la terminal con docker abierto previamente
+
+    docker compose up --build
+
+2. Ejecutar en otra terminal diferente a la anterior la creacion de la base de datos
+
+    docker compose exec db psql -U postgres -d desarrolloweb -c "CREATE TABLE ganadores (id SERIAL PRIMARY KEY, nombre VARCHAR(100) NOT NULL, pokemon VARCHAR(100) NOT NULL, fecha TIMESTAMP DEFAULT CURRENT_TIMESTAMP);"
+
+3. Entrar a:
+
+    http://localhost/
